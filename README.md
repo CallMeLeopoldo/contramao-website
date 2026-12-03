@@ -6,7 +6,7 @@
 
 <h1 align="center">React Vite Template</h1>
 <p align="center">
-🚀 Modern React Template: 2024-Ready and Pre-Configured! 🚀
+🚀 Contramão Website 🚀
 </p>
 <br>
 <p align="center">
