@@ -55,52 +55,54 @@ const App = () => (
     ScreenType="container"
     fullHeight
     border
-    className="p-20 mb-40 flex items-center flex-col"
+    className="p-20 m-10 flex items-center flex-col"
   >
-    <Flex flexDirection="row" className="gap-10 w-full lg:w-auto" alignItems="center">
-      <Flex asElement="section" className="w-full" BackgroundColor="red">
-        <Avatar className="w-1/4 m-3/5 h-auto">
+      <Flex asElement="section" className="flex-row w-full" BackgroundColor="default">
+        <Avatar>
           <Avatar.Image
             className="transition-all duration-300 hover:scale-110 hover:rotate-6 cursor-pointer"
-            src="https://i.pravatar.cc/150?img=68"
+            src="file:///contramaotextocorrido.png"
           />
-          <Avatar.Fallback className="bg-red">JD</Avatar.Fallback>
         </Avatar>
-        <Accordion type="multiple">
-          <Accordion.Item value="item1">
-            <Accordion.Trigger rotate={false}>Dossier</Accordion.Trigger>
-            <Accordion.Content>
-              A Marina diz auuuuuuu.
-            </Accordion.Content>
-          </Accordion.Item>
-        </Accordion>
-        <Accordion type="multiple">
-          <Accordion.Item value="item2">
-            <Accordion.Trigger>Quem Somos</Accordion.Trigger>
-            <Accordion.Content>
-              This is the content for section 2.
-            </Accordion.Content>
-          </Accordion.Item>
-        </Accordion>
-        <Accordion type="multiple">
-          <Accordion.Item value="item3">
-            <Accordion.Trigger>Editoriais</Accordion.Trigger>
-            <Accordion.Content>
-              This is the content for section 3.
-            </Accordion.Content>
-          </Accordion.Item>
-        </Accordion>
       </Flex>
-      {/*<Flex className="w-full p-5" justifyContent="center">*/}
-      {/*  <Model>*/}
-      {/*    <Model.Trigger asChild>*/}
-      {/*      <Button variant="outline">Show Model</Button>*/}
-      {/*    </Model.Trigger>*/}
-      {/*    <Model.Content BackgroundColor="default">*/}
-      {/*      <Model.Header>*/}
-      {/*        <Model.Title>Title</Model.Title>*/}
-      {/*        <Model.Description>Description</Model.Description>*/}
-      {/*      </Model.Header>*/}
+      <Flex asElement="div" className="flex-row h-full w-full" BackgroundColor="default">
+          <Flex asElement="section" className="w-1/3 p-5 h-full" BackgroundColor="red">
+              <Accordion type="multiple">
+                  <Accordion.Item value="item1">
+                      <Accordion.Trigger rotate={false}>Dossier</Accordion.Trigger>
+                      <Accordion.Content>
+                          Dossier #0.
+                      </Accordion.Content>
+                  </Accordion.Item>
+              </Accordion>
+          </Flex>
+          <Flex asElement="section" className="w-1/3 p-5 h-full" BackgroundColor="red">
+              <Accordion type="multiple">
+                  <Accordion.Item value="item2">
+                      <Accordion.Trigger>Quem Somos</Accordion.Trigger>
+                      <Accordion.Content>
+                          This is the content for section 2.
+                      </Accordion.Content>
+                  </Accordion.Item>
+              </Accordion>
+          </Flex>
+          <Flex asElement="section" className="w-1/3 p-5" BackgroundColor="red">
+              <Accordion type="multiple">
+                  <Accordion.Item value="item3">
+                      <Accordion.Trigger>Editoriais</Accordion.Trigger>
+                      <Accordion.Content>
+                          Edição #0
+                      </Accordion.Content>
+                      <Accordion.Content>
+                          Edição #1
+                      </Accordion.Content>
+                      <Accordion.Content>
+                          Edição #2
+                      </Accordion.Content>
+                  </Accordion.Item>
+              </Accordion>
+          </Flex>
+      </Flex>
 
       {/*      <Model.Footer className="gap-2">*/}
       {/*        <Model.Close asChild>*/}
@@ -110,16 +112,9 @@ const App = () => (
       {/*    </Model.Content>*/}
       {/*  </Model>*/}
       {/*</Flex>*/}
-    </Flex>
+
     {/*<AreYouSure />*/}
     {/*<Flex asElement="section" className="space-x-4">*/}
-    {/*  <Avatar>*/}
-    {/*    <Avatar.Image*/}
-    {/*      className="transition-all duration-300 hover:scale-110 hover:rotate-6 cursor-pointer"*/}
-    {/*      src="https://i.pravatar.cc/150?img=68"*/}
-    {/*    />*/}
-    {/*    <Avatar.Fallback className="bg-red">JD</Avatar.Fallback>*/}
-    {/*  </Avatar>*/}
     {/*  <Avatar>*/}
     {/*    <Avatar.Image src="https://i.pravatar.cc/150?img=68" />*/}
     {/*    <Avatar.Fallback>D</Avatar.Fallback>*/}

@@ -7,6 +7,7 @@ const modelVariants = cva("", {
       destructive: "bg-destructive text-heading",
       outline: "border border-input text-heading bg-background text-heading",
       secondary: "bg-secondary text-heading hover:bg-secondary/80",
+      red: "bg-[#520000] text-heading",
       default: "bg-background text-heading",
     },
   },

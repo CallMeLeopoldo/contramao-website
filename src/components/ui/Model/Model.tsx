@@ -11,7 +11,8 @@ interface ModelContent extends RadixDialog.DialogContentProps {
     | "primary"
     | "secondary"
     | "destructive"
-    | "outline";
+    | "outline"
+    | "red";
 }
 interface ModelDescription extends RadixDialog.DialogDescriptionProps {}
 
