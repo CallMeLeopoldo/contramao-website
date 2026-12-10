@@ -17,6 +17,7 @@ import {
   Users,
 } from "lucide-react";
 import { useState } from "react";
+import bg from "/src/assets/background.png";
 import { useForm } from "react-hook-form";
 import { useTheme } from "@Components/hooks";
 import {
@@ -50,68 +51,73 @@ import {
 } from "@Components/ui";
 
 const App = () => (
+  <div
+    className="min-h-svh w-full bg-cover bg-center bg-fixed"
+    style={{ backgroundImage: `url(${bg})` }}  >
   <Container
     asElement="main"
     ScreenType="container"
     fullHeight
     border
-    className="p-20 m-10 flex items-center flex-col"
+    className="p-20 flex items-center flex-col"
   >
-      <Flex asElement="section" className="flex-row w-full" BackgroundColor="default">
-        <Avatar>
-          <Avatar.Image
-            className="transition-all duration-300 hover:scale-110 hover:rotate-6 cursor-pointer"
-            src="file:///contramaotextocorrido.png"
-          />
-        </Avatar>
+    <Flex asElement="section" className="w-full h-1/2 m-2 min-h-0" BackgroundColor="none">
+      <img
+        src="/src/assets/contramaotextocorrido.png"
+        alt="" className="w-full h-full object-contain" />
+    </Flex>
+    <Flex asElement="div" className="flex-row items-stretch w-full" BackgroundColor="default">
+      <Flex asElement="section" className="w-1/5" BackgroundColor="red">
+        <img
+          src="/src/assets/logo.png"
+          alt="" className="w-full object-contain h-20" />
       </Flex>
-      <Flex asElement="div" className="flex-row h-full w-full" BackgroundColor="default">
-          <Flex asElement="section" className="w-1/3 p-5 h-full" BackgroundColor="red">
-              <Accordion type="multiple">
-                  <Accordion.Item value="item1">
-                      <Accordion.Trigger rotate={false}>Dossier</Accordion.Trigger>
-                      <Accordion.Content>
-                          Dossier #0.
-                      </Accordion.Content>
-                  </Accordion.Item>
-              </Accordion>
-          </Flex>
-          <Flex asElement="section" className="w-1/3 p-5 h-full" BackgroundColor="red">
-              <Accordion type="multiple">
-                  <Accordion.Item value="item2">
-                      <Accordion.Trigger>Quem Somos</Accordion.Trigger>
-                      <Accordion.Content>
-                          This is the content for section 2.
-                      </Accordion.Content>
-                  </Accordion.Item>
-              </Accordion>
-          </Flex>
-          <Flex asElement="section" className="w-1/3 p-5" BackgroundColor="red">
-              <Accordion type="multiple">
-                  <Accordion.Item value="item3">
-                      <Accordion.Trigger>Editoriais</Accordion.Trigger>
-                      <Accordion.Content>
-                          Edição #0
-                      </Accordion.Content>
-                      <Accordion.Content>
-                          Edição #1
-                      </Accordion.Content>
-                      <Accordion.Content>
-                          Edição #2
-                      </Accordion.Content>
-                  </Accordion.Item>
-              </Accordion>
-          </Flex>
+      <Flex asElement="section" className="flex-1 p-5" BackgroundColor="red">
+        <Accordion type="multiple">
+          <Accordion.Item value="item1">
+            <Accordion.Trigger rotate={false}>Dossier</Accordion.Trigger>
+            <Accordion.Content>
+              Dossier #0.
+            </Accordion.Content>
+          </Accordion.Item>
+        </Accordion>
       </Flex>
+      <Flex asElement="section" className="flex-1 p-5" BackgroundColor="red">
+        <Accordion type="multiple">
+          <Accordion.Item value="item2">
+            <Accordion.Trigger>Quem Somos</Accordion.Trigger>
+            <Accordion.Content>
+              This is the content for section 2.
+            </Accordion.Content>
+          </Accordion.Item>
+        </Accordion>
+      </Flex>
+      <Flex asElement="section" className="flex-1 p-5" BackgroundColor="red">
+        <Accordion type="multiple">
+          <Accordion.Item value="item3">
+            <Accordion.Trigger>Editoriais</Accordion.Trigger>
+            <Accordion.Content>
+              Edição #0
+            </Accordion.Content>
+            <Accordion.Content>
+              Edição #1
+            </Accordion.Content>
+            <Accordion.Content>
+              Edição #2
+            </Accordion.Content>
+          </Accordion.Item>
+        </Accordion>
+      </Flex>
+    </Flex>
 
-      {/*      <Model.Footer className="gap-2">*/}
-      {/*        <Model.Close asChild>*/}
-      {/*          <Button variant="destructive">Continue</Button>*/}
-      {/*        </Model.Close>*/}
-      {/*      </Model.Footer>*/}
-      {/*    </Model.Content>*/}
-      {/*  </Model>*/}
-      {/*</Flex>*/}
+    {/*      <Model.Footer className="gap-2">*/}
+    {/*        <Model.Close asChild>*/}
+    {/*          <Button variant="destructive">Continue</Button>*/}
+    {/*        </Model.Close>*/}
+    {/*      </Model.Footer>*/}
+    {/*    </Model.Content>*/}
+    {/*  </Model>*/}
+    {/*</Flex>*/}
 
     {/*<AreYouSure />*/}
     {/*<Flex asElement="section" className="space-x-4">*/}
@@ -330,6 +336,7 @@ const App = () => (
     {/*  </DropdownMenu>*/}
     {/*</Flex>*/}
   </Container>
+</div>
 );
 
 const FormComponent = () => {
