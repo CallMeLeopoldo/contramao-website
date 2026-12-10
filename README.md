@@ -1,1 +1,1 @@
-[![Watch the video](https://tensor.art/images/783880129353976014?post_id=783880129349781713)](https://www.youtube.com/watch?v=bE4C8a48o1E)
+[![Watch the video](https://image.tensorartassets.com/cdn-cgi/image/anim=true,plain=false,w=2048,f=jpeg,q=85/posts/images/782693365459434761/eb176a47-b1ad-4ce9-ae24-db93c7898ec1.png)](https://www.youtube.com/watch?v=bE4C8a48o1E)
