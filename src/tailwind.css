@@ -4,6 +4,10 @@
 @tailwind components;
 @tailwind utilities;
 
+.no-scroll {
+  @apply h-svh overflow-hidden;
+}
+
 @layer base {
   :root {
     /* Light theme colors */

@@ -62,4 +62,9 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
 );
 Button.displayName = "Button";
 
+export function openPdf(path: string, slug: string | undefined): void {
+  const filePath = path + slug + ".pdf"
+  window.open(filePath, "_blank", "noopener");
+}
+
 export { Button, type ButtonProps };
