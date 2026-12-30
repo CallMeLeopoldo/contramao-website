@@ -18,8 +18,8 @@ export default function Editorial() {
         border
         className="p-20 flex items-center flex-col"
       >
-        <Flex asElement="section" className="flex w-full p-5" BackgroundColor="none">
-          <Model.Footer className="m-auto text-[#520000] font-bold text-xl"> Editoriais </Model.Footer>
+        <Flex asElement="section" className="flex w-full p-5 bg-opacity-0">
+          <Model.Footer className="m-auto text-[#520000] font-bold text-xl" > Editoriais </Model.Footer>
         </Flex>
           <ul className="space-y-4 w-full">
             {sorted.map((a) => (
@@ -39,7 +39,7 @@ export default function Editorial() {
               </Flex>
             ))}
           </ul>
-        <Flex asElement="div" className="flex w-full p-5" BackgroundColor="none">
+        <Flex asElement="div" className="flex w-full p-5 bg-opacity-0" >
           <Link to="/" className="underline m-auto text-[#520000] font-bold text-xl">← Voltar</Link>
         </Flex>
       </Container>

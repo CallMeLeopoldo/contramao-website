@@ -1,4 +1,5 @@
 type ColorVariantsType =
+  | "none"
   | "default"
   | "primary"
   | "secondary"
@@ -6,6 +7,9 @@ type ColorVariantsType =
   | "accent"
   | "destructive"
   | "background"
+  | "lightred"
+  | "otherred"
+  | "bege"
   | "red";
 
 export { type ColorVariantsType };

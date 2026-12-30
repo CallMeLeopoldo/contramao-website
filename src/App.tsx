@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { useTheme } from "@Components/hooks";
 
 import {
   Container,
@@ -46,10 +45,10 @@ const App = () => (
           alt="" className="w-full object-contain h-20" />
       </Flex>
       <Flex asElement="section" className="flex-1 p-5 items-center" BackgroundColor="red">
-        <Button className="flex-1 p-5 hover:underline bg-[#520000] hover:bg-[#520000] items-center" BackgroundColor="red"><a href="/editoriais"> Edições </a></Button>
+        <Button className="flex-1 p-5 hover:underline bg-[#520000] hover:bg-[#520000] items-center"><a href="/editoriais"> Edições </a></Button>
       </Flex>
       <Flex asElement="section" className="flex-1 p-5 items-center" BackgroundColor="red">
-        <Button className="flex-1 p-5 hover:underline bg-[#520000] hover:bg-[#520000]" BackgroundColor="red"><a href="/dossiers"> Dossiers </a></Button>
+        <Button className="flex-1 p-5 hover:underline bg-[#520000] hover:bg-[#520000]"><a href="/dossiers"> Dossiers </a></Button>
       </Flex>
     </Flex>
   </Container>

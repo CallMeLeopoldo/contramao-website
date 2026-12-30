@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 // Replace these with the same import lines your App / Appv3 uses
-import { Container, Flex, Button } from "@Components/ui";
+import { Container, Flex } from "@Components/ui";
 
 /* ------------------------------------------------------------------ */
 /* Phone layout                                                        */
@@ -10,8 +10,6 @@ import { Container, Flex, Button } from "@Components/ui";
 /*  - logo on its own line, two links side by side underneath          */
 /* ------------------------------------------------------------------ */
 
-const buttonClass =
-  "w-full py-3 px-2 text-sm bg-[#520000] hover:bg-[#520000] hover:underline";
 
 const AppMobile = () => (
   <div className="fixed inset-0 overflow-hidden bg-[#520000]">

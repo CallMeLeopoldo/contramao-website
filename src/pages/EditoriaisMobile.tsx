@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { editoriais } from "../data/editoriais";
-import { Container, Flex, Model, Button } from "@Components/ui";
+import { Container, Flex, Model } from "@Components/ui";
 import { openPdf } from "../components/ui/Button/button";
 import bg from "/src/assets/background.png";
 

@@ -16,5 +16,6 @@ export const color: Record<ColorVariantsType, string> = {
   lightred: "bg-[#e10000]",
   otherred: "bg-[#a81d25]",
   bege: "bg-[#f0e9d7]",
+  none: "bg-transparent"
 
 };

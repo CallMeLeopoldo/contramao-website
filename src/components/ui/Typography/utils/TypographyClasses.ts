@@ -27,6 +27,11 @@ const HeadingVariants: Record<Variants, ClassType> = {
   muted: "header-muted-variant",
   primary: "header-primary-variant",
   secondary: "header-secondary-variant",
+  none: "header-secondary-variant",
+  red: "header-secondary-variant",
+  lightred: "header-secondary-variant",
+  bege: "header-secondary-variant",
+  otherred: "header-secondary-variant"
 } as const;
 
 const TextVariants: Record<Variants, ClassType> = {
@@ -36,6 +41,11 @@ const TextVariants: Record<Variants, ClassType> = {
   muted: "text-muted-variant",
   primary: "text-primary-variant",
   secondary: "text-secondary-variant",
+  red: "text-secondary-variant",
+  lightred: "text-secondary-variant",
+  otherred: "text-secondary-variant",
+  bege: "text-secondary-variant",
+  none: "text-secondary-variant"
 } as const;
 
 export {

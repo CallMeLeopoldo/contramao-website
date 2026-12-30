@@ -1,7 +1,6 @@
 import { useParams, Link } from "react-router-dom";
 import { dossiers } from "../data/dossiers";
 import { Container } from "@Components/ui";
-import bg from "/src/assets/background.png";
 
 export default function DossierPage() {
   const { slug } = useParams<{ slug: string }>();

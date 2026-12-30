@@ -1,52 +1,14 @@
 import {
-  Slash,
   CalendarDays,
-  Cloud,
-  CreditCard,
-  Github,
-  Keyboard,
-  LifeBuoy,
-  LogOut,
-  Mail,
-  MessageSquare,
-  Plus,
-  PlusCircle,
-  Settings,
-  User,
-  UserPlus,
-  Users,
 } from "lucide-react";
-import { useState } from "react";
-import { useForm } from "react-hook-form";
-import { useTheme } from "@Components/hooks";
-import {
-  Form,
-  FormControl,
-  FormDescription,
-  FormField,
-  FormItem,
-  FormLabel,
-  FormMessage,
-} from "@Components/shared/Form/Form";
+
 import {
   Container,
   Button,
   Flex,
-  Model,
   Accordion,
-  ConfirmationDialog,
   Avatar,
-  Badge,
-  Breadcrumb,
-  Checkbox,
-  Typography,
-  ContextMenu,
-  Tooltip,
   HoverCard,
-  Skeleton,
-  Separator,
-  Block,
-  DropdownMenu,
 } from "@Components/ui";
 
 const Appv2 = () => (
@@ -320,71 +282,6 @@ const Appv2 = () => (
 </div>
 );
 
-const FormComponent = () => {
-  const form = useForm();
-
-  return (
-    <Flex asElement="section">
-      <Form {...form}>
-        <FormField
-          control={form.control}
-          name="username"
-          render={({ field }) => (
-            <FormItem>
-              <FormLabel>Username</FormLabel>
-              <FormControl>
-                <input {...field} placeholder="shadCn" />
-                {/* <Input placeholder="shadCn" {...field} /> */}
-              </FormControl>
-              <FormDescription>
-                This is your public display name.
-              </FormDescription>
-              <FormMessage />
-            </FormItem>
-          )}
-        />
-      </Form>
-    </Flex>
-  );
-};
-
-const AreYouSure = () => {
-  const [open, setOpen] = useState<boolean>(false);
-
-  const handleConfirm = () => {
-    alert("Confirmed");
-  };
-
-  const handleCancel = () => {
-    alert("Cancelled");
-  };
-
-  return (
-    <Flex asElement="section">
-      <Button
-        variant="outline"
-        className="m-10"
-        onClick={() => {
-          setOpen(true);
-        }}
-      >
-        Are you sure?
-      </Button>
-      <ConfirmationDialog
-        title="Are you sure?"
-        body="Are you sure you want to delete this item?"
-        model
-        open={open}
-        onOpenChange={() => {
-          setOpen(!open);
-        }}
-        handleConfirm={handleConfirm}
-        handleCancel={handleCancel}
-      />
-    </Flex>
-  );
-};
-
 export const HoverCardDemo = () => (
   <HoverCard>
     <HoverCard.Trigger asChild>
@@ -412,38 +309,5 @@ export const HoverCardDemo = () => (
     </HoverCard.Content>
   </HoverCard>
 );
-
-const ThemeBtn = () => {
-  const { setTheme } = useTheme();
-
-  return (
-    <Flex asElement="div" className="space-x-3 opa">
-      <Button
-        variant="outline"
-        onClick={() => {
-          setTheme("dark");
-        }}
-      >
-        dark
-      </Button>
-      <Button
-        variant="outline"
-        onClick={() => {
-          setTheme("light");
-        }}
-      >
-        light
-      </Button>
-      <Button
-        variant="outline"
-        onClick={() => {
-          setTheme("system");
-        }}
-      >
-        system
-      </Button>
-    </Flex>
-  );
-};
 
 export default Appv2;
